@@ -1,0 +1,49 @@
+{
+  "log_interval_seconds": 2,
+  "global_duration_seconds": 0,
+
+  "magic": "ERS1",
+  "include_timestamp_ns": true,
+
+  "targets": [
+    {
+      "name": "udp_node1",
+      "protocol": "udp",
+      "host": "192.168.100.3",
+      "port": 30000,
+       
+      "payload_text": "This is test sender",
+      "payload_size": 128,
+      "pps": 200,
+      "workers": 1,
+
+      "bind_ip": "192.168.100.2",
+      "source_port": 0,
+
+      "packets_count": 0,
+      "duration_seconds": 0
+    },
+    {
+      "name": "tcp_node2",
+      "protocol": "tcp",
+      "host": "192.168.100.3",
+      "port": 5060,
+
+      "payload_size": 512,
+      "pps": 100,
+      "workers": 1,
+
+      "bind_ip": "192.168.100.2",
+      "source_port": 0,
+
+      "packets_count": 3000,
+      "duration_seconds": 0,
+
+      "tcp_connect_timeout_ms": 2000,
+      "tcp_write_timeout_ms": 2000,
+      "tcp_reconnect_seconds": 2,
+
+      "tcp_framing": "fixed"
+    }
+  ]
+}
