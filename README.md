@@ -42,10 +42,10 @@ go build -o bin/spack ./cmd/spack
 ./spack -mode recv -config recv_config.json
 ```
 
-Только UDP:
+Только TCP:
 
 ```bash
-./spack -mode recv -config recv_config.json -proto udp
+./spack -mode recv -config recv_config.json -proto tcp
 ```
 
 ## Конфигурация
